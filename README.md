@@ -170,3 +170,17 @@ Prevents inventory shocks before month-end
 
 Fully protects doctor’s time
 This system can be implemented immediately, with zero software changes.
+
+Suggested Repo Structure
+clinic-inventory-micro-audit/
+
+README.md
+sample-data/
+opening_inventory.csv
+purchase_register.csv
+sales_register.csv
+closing_inventory.csv
+
+ error-log/
+     weekly_error_log.xlsx
+
